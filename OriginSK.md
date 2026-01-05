@@ -1,5 +1,6 @@
 # Origin-Skript
 # This is made for the plugin NotCredits. You can always use any other one by simply changing the placeholder to your economy.
+# Dependencies: Skript, SkBee, vault, notcredits, luckperms.
 
 command /origin:
     trigger:
